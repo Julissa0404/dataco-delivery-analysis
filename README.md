@@ -6,7 +6,7 @@
 
 **Live dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/julissa.santizo/viz/dataco_dashboard/DataCoDeliveryPerformance)
 
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.png)
 
 ---
 
